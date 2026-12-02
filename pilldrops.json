@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "template": "code-interpreter",
+  "start": "python3 app.py",
+  "port": 8000
+}
